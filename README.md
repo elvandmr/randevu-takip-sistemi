@@ -6,4 +6,7 @@ Terminal uzerinden calisan, randevu yonetimi ve tamamlanan hizmetler icin gelir/
 
 ```bash
 pip install numpy pandas
-python main.py
+python main.py 
+## Randevu Kurallari 
+- Her randevu 1 saat olarak planlanir. 
+- Ayni gun ve saatte ikinci bir aktif randevu olusturulamaz. 
