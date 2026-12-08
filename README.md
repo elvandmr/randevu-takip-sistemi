@@ -13,3 +13,4 @@ python main.py
  
 ## Kullanilan Teknolojiler 
 - Python OOP (Kayit ve Randevu siniflari) ve JSON kalici kayit 
+- NumPy ile ortalama hizmet ucreti ve Pandas ile gelir/kar analizi 
