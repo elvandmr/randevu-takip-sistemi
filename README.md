@@ -10,3 +10,6 @@ python main.py
 ## Randevu Kurallari 
 - Her randevu 1 saat olarak planlanir. 
 - Ayni gun ve saatte ikinci bir aktif randevu olusturulamaz. 
+ 
+## Kullanilan Teknolojiler 
+- Python OOP (Kayit ve Randevu siniflari) ve JSON kalici kayit 
